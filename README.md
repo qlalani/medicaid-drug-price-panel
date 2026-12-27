@@ -5,7 +5,7 @@ What did Medicaid pay for each prescription drug, in each state, in each quarter
 | | |
 | :--- | :--- |
 | **Size** | 4.8 million rows: $198 billion in payments and 1.5 billion prescriptions |
-| **Coverage** | 50 states, Washington, D.C. and Puerto Rico, every quarter of 2022 and 2023 |
+| **Coverage** | 50 states and Washington, D.C. for every quarter of 2022 and 2023, plus Puerto Rico in 2023 |
 | **Match rate** | 97% to 98% of dollars matched to an FDA drug |
 | **Tools** | SQL (DuckDB), Python to run it, pytest |
 

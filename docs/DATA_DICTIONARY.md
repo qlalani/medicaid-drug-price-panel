@@ -9,7 +9,7 @@ One row per drug package, state, program and quarter.
 | Column | Meaning |
 | :--- | :--- |
 | `ndc` | 11-digit drug code |
-| `state` | Two-letter state code, including DC and PR |
+| `state` | Two-letter state code, including DC, and PR for 2023 |
 | `program` | `fee-for-service` or `managed care` |
 | `year`, `quarter` | When the payment was made |
 | `units` | Units paid for, such as tablets, milliliters or vials |
