@@ -1,5 +1,7 @@
 data/raw/*
 !data/raw/README.md
+data/states/
+work/
 .venv/
 __pycache__/
 .pytest_cache/

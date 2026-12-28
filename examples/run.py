@@ -5,16 +5,17 @@ from pathlib import Path
 import duckdb
 
 ROOT = Path(__file__).parent.parent
+TABLES = ("drugs", "brand_markets", "national_payments", "fda_products", "drug_products", "listings", "same_strength")
 
 
 def connect() -> duckdb.DuckDBPyConnection:
-    """Open the published tables and create the joined panel view."""
+    """Open the published tables and create the joined panel view. State payments are 2022 and 2023, the years kept in the repo."""
     con = duckdb.connect()
     data = ROOT / "data" / "published"
-    for table, files in {"drugs": "drugs", "first_generic_markets": "first_generic_markets",
-                         "medicaid_payments": "medicaid_payments_*"}.items():
-        con.execute(f"CREATE VIEW {table} AS SELECT * FROM '{data}/{files}.parquet'")
-    con.execute((ROOT / "sql" / "05_drug_price_panel.sql").read_text())
+    for table in TABLES:
+        con.execute(f"create view {table} as from '{data}/{table}.parquet'")
+    con.execute(f"create view state_payments as from '{data}/medicaid_payments_*.parquet'")
+    con.execute((ROOT / "sql" / "08_panel.sql").read_text())
     return con
 
 
