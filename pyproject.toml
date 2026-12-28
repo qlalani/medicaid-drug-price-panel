@@ -1,7 +1,7 @@
 [project]
 name = "medicaid-drug-price-panel"
-version = "1.0.0"
-description = "Links FDA drug codes to Medicaid payments, 2022-2023"
+version = "2.0.0"
+description = "Links every Medicaid drug payment since 2011 to what the drug is, and dates first generics"
 requires-python = ">=3.11"
 dependencies = ["duckdb>=1.2"]
 

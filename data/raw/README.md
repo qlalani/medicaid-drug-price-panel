@@ -1,13 +1,13 @@
 # Raw files
 
-Put these four files here. They are about 1.1 GB and are not stored in the repo.
+`uv run python/00_download.py` puts these files here. They take about 1.5 GB and are not stored in the repo.
 
 | File | Source |
 | :--- | :--- |
-| `sdud_2022.csv` | <https://download.medicaid.gov/data/sdud2022_updated11242026.csv> |
-| `sdud_2023.csv` | <https://download.medicaid.gov/data/sdud2023_updated11242026.csv> |
-| `package.csv`, `product.csv` | FDA National Drug Code directory, April 2024 copy, saved as CSV |
+| `sdud_2011.parquet` to `sdud_2026.parquet` | Medicaid State Drug Utilization Data, one file a year |
+| `mdrp_q3_2026.csv` | Medicaid Drug Rebate Program product file, 2014Q3 to 2026Q3 |
+| `ob/` | FDA Orange Book |
+| `daf/` | Drugs@FDA |
+| `ndc/` | FDA National Drug Code directory |
 
-Medicaid changes the date in its links when it revises the files. The FDA directory lists only current products, so a new download will give slightly different results.
-
-`data/reference/first_generics_2022.csv` lists the FDA applications for first generics approved in 2022. I collected it in April 2024.
+The download addresses are in the script. This build used the files of 28 December 2026. Medicaid and the FDA replace them over time, so a later download can give slightly different results.
